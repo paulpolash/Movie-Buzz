@@ -1,6 +1,5 @@
 package com.example.moviebuzz.data.repository
 
-import android.util.Log
 import com.example.androidarchitecture.util.Result
 import com.example.moviebuzz.data.mapper.toCurrentMovieDbData
 import com.example.moviebuzz.data.mapper.toDbData
